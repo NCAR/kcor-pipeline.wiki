@@ -9,6 +9,7 @@
 7. Create list of 'ok' full resolution and cropped GIF files and compressed L1 FITS files
 8. Copy L1 files to web directories
 9. Copy NRGF files to 'fullres' directory
+10. When finished, remove `list_l0` (If that file is still there, something didn't finish)
 
 
 # kcorqsc.pro (IDL)
@@ -29,7 +30,7 @@
 1. Creates a NRG GIF file from a KCor level 1 image
 
 
-# kcor_eod (perl)
+# kcor_eod (perl) (can be run stand along)
 
 1. Wait for a T1 log file to appear in 'date' directory, then copy it to the 'level0' subdirectory
 2. Check for missing files in 'level0' subdirectory and also verify the file size
@@ -38,7 +39,7 @@
 5. Create catalog files (`dokcor_catalog.pro` and `kcor_catalog.pro`)
 
 
-# kcorar (perl)
+# kcorar (perl) (executed by `kcor_eod`, don't run by itself)
 
 1. Compress the L0 FITS files (gzip)
 2. Create a tar file (`YYYYMMDD_kcor_l0.tar`) containing the L0 FITS files and T1 log file
@@ -54,3 +55,6 @@
 # docker_catalog.pro (IDL)
 
 1. Generates catalog files
+
+
+If processing doesn't finish, e.g. processing server dies, you may not get an email. If you don't get an email, check to see if something failed.
