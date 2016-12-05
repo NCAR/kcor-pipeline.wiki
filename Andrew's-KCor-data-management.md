@@ -23,13 +23,29 @@
 
 1. Creates a NRG GIF file from a KCor level 1 image
 
+
 # kcor_eod (perl)
+
+1. Wait for a T1 log file to appear in 'date' directory, then copy it to the 'level0' subdirectory
+2. Check for missing files in 'level0' subdirectory and also verify the file size
+3. If validation is successful, execute `scorer` (perl)
+4. Create engineering plots (`kcorp.pro`)
+5. Create catalog files (`dokcor_catalog.pro` and `kcor_catalog.pro`)
+
 
 # kcorar (perl)
 
+1. Compress the L0 FITS files (gzip)
+2. Create a tar file (`YYYYMMDD_kcor_l0.tar`) containing the L0 FITS files and T1 log file
+3. Create a tar listing of the contents of the tar file
+4. Create a link to the tar file in the HPSS queue directory.
+
+
 # kcorp.pro (IDL)
+
+1. Creates two plots (GIF) in the 'p' subdirectory: `YYYYMMDD_list_eng.gif` and `YYYYMMDD_list_foc.gif`
+
 
 # docker_catalog.pro (IDL)
 
 1. Generates catalog files
-
