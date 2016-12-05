@@ -1,4 +1,4 @@
 Welcome to the kcor-pipeline wiki!
 
-[[Data management|Andrew's-KCor-data-management]]
+See the [[Data management|Andrew's-KCor-data-management]] page for information about the current data management.
 
