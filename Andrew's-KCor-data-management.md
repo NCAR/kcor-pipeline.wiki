@@ -10,16 +10,21 @@
 8. Copy L1 files to web directories
 9. Copy NRGF files to 'fullres' directory
 
+
 # kcorqsc.pro (IDL)
 
 1. Evaluates the characteristics of a KCor level 0 FITS file
 2. Adds the FITS filename to the appropriate file, depending upon the quality of category
 3. All quality file lists are located in 'q' subdirectory
 
+
 # kcorl1.pro (IDL)
 
-# kcor_nrg.pro (IDL)
+1. Accepts a list of KCor level 0 files and creates pseudo-calibration (level 1) FITS files, stored in the raw `level1` subdirectory
+2. A normalized, radially-graded filter GIF image (NRGF) is stored in archive `nrgf` directory, at a cadence of 2 minutes
 
+
+# kcor_nrg.pro (IDL)
 
 1. Creates a NRG GIF file from a KCor level 1 image
 
