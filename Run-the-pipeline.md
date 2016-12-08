@@ -1,6 +1,4 @@
-# Running the KCor pipeline
-
-## End-of-day
+### End-of-day
 
 At the end of the day, run the `runkcor_eod.sh` shell script. It sets up the environment for IDL and launches the `kcor_eod.pro` IDL program. The syntax for running `runkcor_eod.sh` is:
 
