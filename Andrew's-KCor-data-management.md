@@ -34,7 +34,7 @@
 
 1. Wait for a T1 log file to appear in 'date' directory, then copy it to the 'level0' subdirectory
 2. Check for missing files in 'level0' subdirectory and also verify the file size
-3. If validation is successful, execute `scorer` (perl)
+3. If validation is successful, execute `kcorar` (perl)
 4. Create engineering plots (`kcorp.pro`)
 5. Create catalog files (`dokcor_catalog.pro` and `kcor_catalog.pro`)
 
