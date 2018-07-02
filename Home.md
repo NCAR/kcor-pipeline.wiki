@@ -1,7 +1,3 @@
-Welcome to the kcor-pipeline wiki!
-
-See the [[Data management|Andrew's-KCor-data-management]] page for information about the current data management.
-
-See the [[Run the pipeline|Run-the-pipeline]] page for information on how to run the new pipeline using a configuration file.
+If you want to run the pipeline, see the [[Install the pipeline|Install-the-pipeline]] and [[Run the pipeline|Run-the-pipeline]] pages for information on how to install and run the new pipeline.
 
 Discussion of contents and use of [[calibration GBU parameter files|Calibration-GBU-parameter-files]].
