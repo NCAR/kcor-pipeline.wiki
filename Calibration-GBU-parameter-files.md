@@ -9,7 +9,7 @@ The files contain three variables with the mean and standard deviation relevant 
 The first dimension in all the arrays are for the 2 cameras (0,1). The next element in the darks and flats arrays are the mean and standard deviation values (0,1) respectively.
 
 The 2nd dimension in the `calpol` array is the angle of rotation of the cal polarizer. There are 8 possible angles. 
-Check the fits header keyword 'CALPANG'  to find the rotation angle. The 8 nominal values are:
+Check the FITS header keyword 'CALPANG'  to find the rotation angle. The 8 nominal values are:
 
     0, 180 degrees (these are equivalent) Please check for both 0 and 180
     22.5 degrees
