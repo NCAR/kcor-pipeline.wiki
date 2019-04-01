@@ -5,7 +5,7 @@ The new pipeline uses a configuration file to specify how the pipeline should be
 
 ### Running the pipeline
 
-Running the pipeline required a Python 3 installation with the `psutil` package installed (can be installed via `pip`).
+Running the pipeline requires a Python 3 installation with the `psutil` package installed (can be installed via `pip`).
 
 Use the `kcor` script in the `bin` directory of a *kcor-pipeline* installation to run the pipeline. As stated above, you will need to have a valid and appropriately named configuration file.
 
