@@ -12,11 +12,11 @@ Use the `kcor` script in the `bin` directory of a *kcor-pipeline* installation t
 
 To run the pipeline for a day, or range of days, do something like the following:
 
-    $ kcor -f reprocess-2018 20180702
+    $ kcor process -f reprocess-2018 20180702
 
 where `reprocess-2018` is the "FLAGS" portion of a configuration filename to be used for the run. To run the pipeline for multiple days, use "-" (for a range with the start date inclusive and the end date exclusive) and "," to combine dates, like:
 
-    $ kcor -f reprocess-2018 20180601-20180701,20180704
+    $ kcor process -f reprocess-2018 20180601-20180701,20180704
 
 which runs the pipeline for all of June 2018 plus 20180704 (but *not* 20180701).
 
@@ -25,10 +25,10 @@ which runs the pipeline for all of June 2018 plus 20180704 (but *not* 20180701).
 
 To run the calibration for a day, or range of days, do something like the following:
 
-    $ kcor -c -f reprocess-2018 20180702
+    $ kcor cal -f reprocess-2018 20180702
 
 where `reprocess-2018` is the "FLAGS" portion of a configuration filename to be used for the run. You can also do:
 
-    $ kcor --cal-list files.txt -f reprocess-2018 20180702
+    $ kcor cal --list files.txt -f reprocess-2018 20180702
 
 where `files.txt` is a file containing a list of files to use for a calibration.
