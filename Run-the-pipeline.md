@@ -1,6 +1,6 @@
 ### Configuration file
 
-The new pipeline uses a configuration file to specify how the pipeline should be run, i.e., to specify paths, which actions to perform, etc. You always need a configuration file for running the pipeline. The configuration filename should be `kcor.FLAGS.cfg`. See `config\kcor.spec.cfg` for the definition of each possible option. You must change at least the paths in this file in order to run the pipeline. 
+The new pipeline uses a configuration file to specify how the pipeline should be run, i.e., to specify paths, which actions to perform, etc. You always need a configuration file for running the pipeline. The configuration filename should be `kcor.FLAGS.cfg`. See `config/kcor.spec.cfg` for the definition of each possible option. You must change at least the paths in this file in order to run the pipeline. 
 
 
 ### Running the pipeline
