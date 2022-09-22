@@ -1,3 +1,5 @@
+#### Preliminaries
+
 The following solutions to common issues often require using the production pipeline. The `kcor` command referenced below is located at:
 
     /hao/acos/św/pipeline/kcor-pipeline/bin/kcor
