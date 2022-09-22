@@ -58,6 +58,7 @@ The `kcor` command can get the missing files for you:
 
 The `kcor missing` command requires the machine log, so if the machine log is missing also, get that first.
 
+Mike to add command to re-run the day and push to archvie.
 
 #### The end-of-day pipeline crashes.
 
