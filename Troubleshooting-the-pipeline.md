@@ -14,7 +14,21 @@ If you need to run the pipeline, i.e., `kcor rt`, `kcor eod`, `kcor process`, et
 ## Realtime issues
 
 
-#### The realtime pipeline crashes.
+#### The realtime pipeline crashes
+
+If the realtime pipeline crashes in a standard manner, you will receive an email showing the error. You can also check out the realtime log in:
+
+    /hao/acos/kcor/logs/2022/YYYYMMDD.realtime.log
+
+You can filter the results to find the error with:
+
+    $ kcor log -e /hao/acos/kcor/logs/2022/YYYYMMDD.realtime.log
+
+But then might want to jump into an editor to examine the context of the error to determine what was happening right before the crash or what file was being processed at the time of the crash.
+
+This doesn't happen frequently, so there are no common cases here.
+
+If the error is a crash handling a few files that seem odd for some reason, try renaming the level 0 files to not end in `.fts` or `.fts.gz`. This should temporarily allow the pipeline to progress.
 
 
 #### Validation errors
@@ -24,11 +38,12 @@ These are warnings and don't need to be dealt with immediately on the pipeline s
 
 ## CME detection issues
 
+There aren't any common issues here right now.
 
 
 ## End-of-day issues
 
-#### The end-of-day pipeline fails to run.
+#### The end-of-day pipeline fails to run
 
 You would not get an end-of-day email in this case. This happens for two main reasons:
 
@@ -51,7 +66,7 @@ Finishing the realtime processing and running the end-of-day processing are just
     $ kcor eod -f production YYYYMMDD
 
 
-#### There are missing files.
+#### There are missing files
 
 The end-of-day email will indicate that there are missing files.
 
@@ -65,6 +80,11 @@ The `kcor` command can get the missing files for you:
     $ exit
 
 The `kcor missing` command requires the machine log, so if the machine log is missing also, get that first.
+
+If there were missing files, you now need to reprocess the day and archive the level 0 containing the missing files:
+
+    $ kcor process -f reprocess YYYYMMDD
+    $ kcor archive --level 0 -f production YYYYMMDD
 
 Mike to add command to re-run the day and push to archvie.
 
