@@ -35,9 +35,33 @@ Finishing the realtime processing and running the end-of-day processing are just
     $ kcor rt -f production YYYYMMDD
     $ kcor eod -f production YYYYMMDD
 
-#### The end-of-day pipeline crashes.
-
-There would be errors listed in the end-of-day email.
-
 
 #### There are missing files.
+
+The end-of-day email will indicate that there are missing files.
+
+The `kcor` command can get the missing files for you:
+
+    $ cd /hao/dawn/Data/KCor/raw/YYYYMMDD
+    $ kcor missing -f production -s YYYYMMDD > get_missing.sh
+    $ chmod +x get_missing.sh
+    $ su ldm
+    $ ./get_missing.sh
+    $ exit
+
+The `kcor missing` command requires the machine log, so if the machine log is missing also, get that first.
+
+
+#### The end-of-day pipeline crashes.
+
+There would be errors listed in the end-of-day email. You can also check out the end-of-day log in:
+
+    /hao/acos/kcor/logs/2022/YYYYMMDD.eod.log
+
+You can filter the results to find the error with:
+
+    $ kcor log -e /hao/acos/kcor/logs/2022/YYYYMMDD.eod.log
+
+But then might want to jump into an editor to examine the context of the error to determine what was happening right before the crash or what file was being processed at the time of the crash.
+
+This doesn't happen frequently, so there are no common cases here.
