@@ -86,9 +86,8 @@ If there were missing files, you now need to reprocess the day and archive the l
     $ kcor process -f reprocess YYYYMMDD
     $ kcor archive --level 0 -f production YYYYMMDD
 
-Mike to add command to re-run the day and push to archvie.
 
-#### The end-of-day pipeline crashes.
+#### The end-of-day pipeline crashes
 
 There would be errors listed in the end-of-day email. You can also check out the end-of-day log in:
 
