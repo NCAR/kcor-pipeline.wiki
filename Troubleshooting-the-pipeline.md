@@ -1,3 +1,10 @@
+The following solutions to common issues often require using the production pipeline. The `kcor` command referenced here is:
+
+    /hao/acos/św/pipeline/kcor-pipeline/bin/kcor
+
+If you need to run the pipeline, i.e., `kcor rt`, `kcor eod`, or `kcor process`, then you will need a relatively safe way to have a terminal session open for a potentially long time, maybe several hours. Running it from its own terminal window on a Linux server at CG-1 is probably OK, but from a laptop at home is probably not OK. If the session is interrupted for some reason, you will have to clean up from the pipeline getting terminated as well as whatever caused you to run the pipeline in the first place. If I am at home, I use `screen` on a Linux server to launch long running processes.
+
+
 ## Realtime issues
 
 
