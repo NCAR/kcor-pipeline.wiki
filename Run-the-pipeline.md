@@ -3,6 +3,20 @@
 The new pipeline uses a configuration file to specify how the pipeline should be run, i.e., to specify paths, which actions to perform, etc. You always need a configuration file for running the pipeline. The configuration filename should be `kcor.FLAGS.cfg`. See `config/kcor.spec.cfg` for the definition of each possible option. You must change at least the paths in this file in order to run the pipeline. 
 
 
+#### Database credentials
+
+If you want to use the database, you must have your database login credentials in a file. I recommend creating a file that is not viewable by anyone but yourself. The format of the file should be:
+
+    [pipeline]
+    host     : {database URL}
+    user     : {actual username here}
+    password : {actual password here}
+    port     : 3306
+    database : MLSO
+
+It can have multiple logins in it, the config file specifies the location of the file and which section of the file to use.
+
+
 ### Running the pipeline
 
 Running the pipeline requires a Python 3 installation with the `psutil` package installed (can be installed via `pip`).
