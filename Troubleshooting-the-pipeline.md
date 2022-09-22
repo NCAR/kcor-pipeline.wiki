@@ -1,8 +1,12 @@
-The following solutions to common issues often require using the production pipeline. The `kcor` command referenced here is:
+The following solutions to common issues often require using the production pipeline. The `kcor` command referenced below is located at:
 
     /hao/acos/św/pipeline/kcor-pipeline/bin/kcor
 
-If you need to run the pipeline, i.e., `kcor rt`, `kcor eod`, or `kcor process`, then you will need a relatively safe way to have a terminal session open for a potentially long time, maybe several hours. Running it from its own terminal window on a Linux desktop at CG-1 is probably OK, but from a laptop at home is probably not OK. If the session is interrupted for some reason, you will have to clean up from the pipeline getting terminated as well as whatever caused you to run the pipeline in the first place. If I am at home, I use `screen` on a Linux server to launch long running processes.
+This file is a Python script, so you will have to have a Python 3 interpreter in your `$PATH`. You can use mine by putting the following directory in your `$PATH`:
+
+    /home/mgalloy/anaconda3/bin
+
+If you need to run the pipeline, i.e., `kcor rt`, `kcor eod`, `kcor process`, etc as detailed below, then you will need a relatively safe way to have a terminal session open for a potentially long time, maybe several hours. Running it from its own terminal window on a Linux desktop at CG-1 is probably OK, but from a laptop at home is probably not. If the session is interrupted for some reason, you will have to clean up from the pipeline getting terminated as well as whatever caused you to run the pipeline in the first place. If I am at home, I use `screen` on a Linux server that I have `ssh`-ed to in order to launch long running processes.
 
 
 ## Realtime issues
@@ -11,7 +15,9 @@ If you need to run the pipeline, i.e., `kcor rt`, `kcor eod`, or `kcor process`,
 #### The realtime pipeline crashes.
 
 
-#### Validation errors.
+#### Validation errors
+
+These are warnings and don't need to be dealt with immediately on the pipeline side. They are meant to alert us to the fact that the raw files have changed in some way the pipeline didn't expect. If you are OK with the change, ignore the warnings. If not, it is an issue for the observation code.
 
 
 ## CME detection issues
