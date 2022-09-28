@@ -13,7 +13,7 @@ If you need to run the pipeline, i.e., `kcor rt`, `kcor eod`, `kcor process`, et
 
 ## Realtime issues
 
-The following issues can be addressed, in some case, that current day, but don't reprocess the current day!
+The following issues can be addressed, in some cases, on the observing day, but don't reprocess the current day!
 
 
 #### The realtime pipeline crashes
