@@ -43,7 +43,7 @@ There aren't any common issues here right now.
 
 ## End-of-day issues
 
-The following issues need to be addressed the following day. Don't reprocess the current day!
+The following issues need to be addressed the day following the observing day. Don't reprocess the current day!
 
 
 #### The end-of-day pipeline fails to run
