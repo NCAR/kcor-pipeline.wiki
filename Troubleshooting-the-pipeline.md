@@ -43,6 +43,9 @@ There aren't any common issues here right now.
 
 ## End-of-day issues
 
+The following issues need to be addressed the following day. Don't reprocess the current day!
+
+
 #### The end-of-day pipeline fails to run
 
 You would not get an end-of-day email in this case. This happens for two main reasons:
