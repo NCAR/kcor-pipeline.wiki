@@ -47,6 +47,8 @@ There aren't any common issues here right now.
 
 The following issues need to be addressed the day following the observing day. Don't reprocess the current day!
 
+If you have set the pipeline to be run nightly, you should get an email notification of how the production pipeline ran the previous day. Note for HAO users: we run the pipeline at MLSO and in Boulder, so you should get two end-of-day emails.
+
 
 #### The end-of-day pipeline fails to run
 
