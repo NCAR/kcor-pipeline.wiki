@@ -40,7 +40,9 @@ These are warnings and don't need to be dealt with immediately on the pipeline s
 
 ## CME detection issues
 
-There aren't any common issues here right now.
+There aren't any common issues here right now. To troubleshot issues, look in the CME log file:
+
+    /export/data1/Data/KCor/logs/YYYY/YYYYMMDD.cme.log
 
 
 ## End-of-day issues
