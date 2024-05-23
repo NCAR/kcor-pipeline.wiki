@@ -1,10 +1,12 @@
+## Documentation
+
 Some documentation available for KCor:
 
 - [KCor Instrument and Observations]
 - [KCor utilities] and [instructions]
 - [KCor Instrument page]
 
-Papers:
+## Papers
 
 - "[Design and Measurement of the Stokes Polarimeter for the COSMO K-Coronagraph]"
 - "[Science Requirements of the COSMO K-Coronagraph]"
