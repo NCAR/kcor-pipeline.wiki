@@ -10,4 +10,4 @@
 ## Level 2 processing
 
 - correct sky polarization using method specified in config file, either "subtraction" (default) or "sine2theta"
-- correct for sky transmission.
+- correct for sky transmission
