@@ -8,8 +8,8 @@ A list of the various products produced by the KCor pipeline.
 | | | NRGF | nrgf | FITS, GIF |
 | | | avg pB | pbavg | FITS, GIF |
 | | | enh avg pB | pbavgenh | FITS, GIF |
-| | | ext avg pB | pbextavg | FITS, GIF |
-| | | enh ext avg pB | pbextavgenh | FITS, GIF |
+| | `YYYYMMDD_HHMMSS_kcor_l2_pb_extavg.fts.gz` | ext avg pB | pbextavg | FITS, GIF |
+| | `YYYYMMDD_HHMMSS_kcor_l2_pb_extavg_enhanced.fts.gz` | enh ext avg pB | pbextavgenh | FITS, GIF |
 | | | avg NRGF | nrgfavg | FITS, GIF |
 | | `YYYYMMSS_HHMMSS_kcor_l2_nrgf_extavg.fts.gz` | ext avg NRGF | nrgfextavg | FITS, GIF |
 | | | enh avg NRGF | nrgfavgenh | FITS, GIF |
