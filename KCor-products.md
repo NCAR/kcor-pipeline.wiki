@@ -4,15 +4,15 @@ A list of the various products produced by the KCor pipeline.
 
 | Name | Filename | PRODUCT name | Database product name | Formats |
 | --- | --- | -------- | -------- | ---------------- |
-| | | pB | pB | FITS, GIF |
-| | | NRGF | nrgf | FITS, GIF |
-| | | avg pB | pbavg | FITS, GIF |
-| | | enh avg pB | pbavgenh | FITS, GIF |
-| | `YYYYMMDD_HHMMSS_kcor_l2_pb_extavg.fts.gz` | ext avg pB | pbextavg | FITS, GIF |
-| | `YYYYMMDD_HHMMSS_kcor_l2_pb_extavg_enhanced.fts.gz` | enh ext avg pB | pbextavgenh | FITS, GIF |
-| | | avg NRGF | nrgfavg | FITS, GIF |
+| pB | `YYYYMMDD_HHMMSS_kcor_l2_pb.fts.gz` | pB | pB | FITS, GIF |
+| NRGF | `YYYYMMDD_HHMMSS_kcor_l2_nrgf.fts.gz` | NRGF | nrgf | FITS, GIF |
+| pB average | `YYYYMMDD_HHMMSS_kcor_l2_pb_avg.fts.gz` | avg pB | pbavg | FITS, GIF |
+| Enhanced pB averages | `YYYYMMDD_HHMMSS_kcor_l2_pb_avg_enhanced.fts.gz` | enh avg pB | pbavgenh | FITS, GIF |
+| pB extended average | `YYYYMMDD_HHMMSS_kcor_l2_pb_extavg.fts.gz` | ext avg pB | pbextavg | FITS, GIF |
+| Enhanced pB extended average| `YYYYMMDD_HHMMSS_kcor_l2_pb_extavg_enhanced.fts.gz` | enh ext avg pB | pbextavgenh | FITS, GIF |
+| | `YYYYMMDD_HHMMSS_kcor_l2_nrgf_avg.fts.gz` | avg NRGF | nrgfavg | FITS, GIF |
 | | `YYYYMMSS_HHMMSS_kcor_l2_nrgf_extavg.fts.gz` | ext avg NRGF | nrgfextavg | FITS, GIF |
-| | | enh avg NRGF | nrgfavgenh | FITS, GIF |
+| | ``YYYYMMDD_HHMMSS_kcor_l2_nrgf_extavg_enhanced.fts.gz` | enh avg NRGF | nrgfavgenh | FITS, GIF |
 | | `YYYYMMSS_HHMMSS_kcor_l2_nrgf_extavg_enhanced.fts.gz` | enh ext avg NRGF | nrgfextavgenh | FITS, GIF |
 | Subtractions | `YYYYMMDD_HHMMSS_kcor_minus_HHMMSS_{good,pass}.fts.gz` | level 2 pB subtraction | pbdiff | FITS, GIF |
 | | | — | nrgf+diff | GIF |
