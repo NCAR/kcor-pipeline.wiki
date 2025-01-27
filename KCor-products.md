@@ -12,10 +12,10 @@ A list of the various products produced by the KCor pipeline.
 | Enhanced pB extended average | `YYYYMMDD_HHMMSS_kcor_l2_pb_extavg_enhanced.fts.gz` | enh ext avg pB | pbextavgenh | FITS, GIF |
 | NRGF average | `YYYYMMDD_HHMMSS_kcor_l2_nrgf_avg.fts.gz` | avg NRGF | nrgfavg | FITS, GIF |
 | NRGF extended average | `YYYYMMSS_HHMMSS_kcor_l2_nrgf_extavg.fts.gz` | ext avg NRGF | nrgfextavg | FITS, GIF |
-| Enhanced NRGF average | ``YYYYMMDD_HHMMSS_kcor_l2_nrgf_extavg_enhanced.fts.gz` | enh avg NRGF | nrgfavgenh | FITS, GIF |
+| Enhanced NRGF average | `YYYYMMDD_HHMMSS_kcor_l2_nrgf_extavg_enhanced.fts.gz` | enh avg NRGF | nrgfavgenh | FITS, GIF |
 | Enhanced NRGF extended average | `YYYYMMSS_HHMMSS_kcor_l2_nrgf_extavg_enhanced.fts.gz` | enh ext avg NRGF | nrgfextavgenh | FITS, GIF |
 | Subtractions | `YYYYMMDD_HHMMSS_kcor_minus_HHMMSS_{good,pass}.fts.gz` | level 2 pB subtraction | pbdiff | FITS, GIF |
-| | | — | nrgf+diff | GIF |
+| NRGF + GIF images | `YYYYMMDD_HHMM_kcor_l2_nrgf_and_diff.gif` | — | nrgf+diff | GIF |
 | Synoptic maps | `YYYYMMDD.kcor.28day.synoptic.rHHH.{fts,gif}` | — | — | FITS, GIF |
 | Enhanced synoptic maps | `YYYYMMDD.kcor.28day.synoptic.enhanced.rHHH.{fts,gif}` | — | — | FITS, GIF |
 
