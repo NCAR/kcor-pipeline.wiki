@@ -26,8 +26,10 @@ A list of the various products produced by the KCor pipeline.
 | NRGF + GIF movie |`YYYYMMDD_kcor_l2_nrgf_and_diff.mp4` | — | — | mp4 |
 | Synoptic maps | `YYYYMMDD.kcor.28day.synoptic.rHHH.{fts,gif}` | — | — | FITS, GIF |
 | Enhanced synoptic maps | `YYYYMMDD.kcor.28day.synoptic.enhanced.rHHH.{fts,gif}` | — | — | FITS, GIF |
-| Enhanced NRGF average movie |`YYYYMMDD_kcor_l2_nrgf_avg_enhanced.mp4` | — | — | mp4 |
-| Enhanced cropped NRGF average movie |`YYYYMMDD_kcor_l2_nrgf_avg_cropped_enhanced.mp4` | — | — | mp4 |
+| Enhanced NRGF average movie | `YYYYMMDD_kcor_l2_nrgf_avg_enhanced.mp4` | — | — | mp4 |
+| Enhanced cropped NRGF average movie | `YYYYMMDD_kcor_l2_nrgf_avg_cropped_enhanced.mp4` | — | — | mp4 |
+| Various cropped GIFs | | — | — | GIF |
+| Profile | | — | — | GIF, txt |
 
 ## Engineering products
 
