@@ -29,7 +29,10 @@ A list of the various products produced by the KCor pipeline.
 | Enhanced NRGF average movie | `YYYYMMDD_kcor_l2_nrgf_avg_enhanced.mp4` | — | — | mp4 |
 | Enhanced cropped NRGF average movie | `YYYYMMDD_kcor_l2_nrgf_avg_cropped_enhanced.mp4` | — | — | mp4 |
 | Various cropped GIFs | | — | — | GIF |
-| Profile | | — | — | GIF, txt |
+
 
 ## Engineering products
 
+| Name | Filename | Formats |
+| Azimuthal profile | 20240409.kcor.mean-pb-H.HH.{gif,txt} | GIF, txt |
+| Raidal profile | 20240409.kcor.radial.intensity.{gif,txt} | GIF, txt |
