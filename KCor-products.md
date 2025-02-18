@@ -34,5 +34,27 @@ A list of the various products produced by the KCor pipeline.
 ## Engineering products
 
 | Name | Filename | Formats |
-| Azimuthal profile | 20240409.kcor.mean-pb-H.HH.{gif,txt} | GIF, txt |
-| Raidal profile | 20240409.kcor.radial.intensity.{gif,txt} | GIF, txt |
+| Daily azimuthal profile | `YYYYMMDD.kcor.mean-pb-H.HH.{gif,txt}` | GIF, txt |
+| Daily radial profile | `YYYYMMDD.kcor.radial.intensity.{gif,txt}` | GIF, txt |
+| Radial profiles | `YYYYMMDD_HHMMSS_kcor_profile.gif` | GIF |
+| Radial NRGF profiles | `YYYYMMDD_HHMMSS_kcor_nrgf_profile.gif` | GIF |
+| Level 0 row/col averages | `YYYYMMDD.kcor.l0.{medrows,medcols}.{cam0,cam1}.gif` | GIF |
+| Level 2 row/col averages | `YYYYMMDD.kcor.l2.{meancols,meanrows,medcols,medrows}.gif` | GIF |
+
+| Image scale | `YYYYMMDD.kcor.daily.image_scale.{csv,gif}` | GIF, CSV |
+
+20240409.kcor.28day.o1focus.gif
+20240409.kcor.daily.o1focus.gif
+20240409.kcor.gain-profile.gif
+
+
+
+
+20240409.kcor.mission.image_scale.gif
+20240409.kcor.ocen.gif
+20240409.kcor.rocc.gif
+20240409.kcor.rolling.90day.image_scale.gif
+20240409.kcor.sgs.{dec,ra,signal}.gif
+20240409.kcor.sgs.sky_transmission_and_seeing.gif
+20240409.kcor.skytrans-correct.gif
+
