@@ -9,9 +9,11 @@ A list of the various products produced by the KCor pipeline.
 | NRGF | `YYYYMMDD_HHMMSS_kcor_l2_nrgf.fts.gz` | NRGF | nrgf | FITS, GIF |
 | NRGF cropped | `YYYYMMDD_HHMMSS_kcor_l2_nrgf_cropped.gif` | — | — | GIF |
 | pB average | `YYYYMMDD_HHMMSS_kcor_l2_pb_avg.fts.gz` | avg pB | pbavg | FITS, GIF |
+| pB average cropped | `YYYYMMDD_HHMMSS_kcor_l2_pb_avg_cropped.gif` | — | — | GIF |
 | Average pB movie |`YYYYMMDD_kcor_l2_pb_avg.mp4` | — | — | mp4 |
 | Cropped average pB movie |`YYYYMMDD_kcor_l2_pb_avg_cropped.mp4` | — | — | mp4 |
 | Enhanced pB average | `YYYYMMDD_HHMMSS_kcor_l2_pb_avg_enhanced.fts.gz` | enh avg pB | pbavgenh | FITS, GIF |
+| Cropped enhanced pB average | `YYYYMMDD_HHMMSS_kcor_l2_pb_avg_cropped_enhanced.gif` | — | — | GIF |
 | Enhanced pB average movie |`YYYYMMDD_kcor_l2_pb_avg_enhanced.mp4` | — | — | mp4 |
 | Cropped enhanced pB average movie |`YYYYMMDD_kcor_l2_pb_avg_cropped_enhanced.mp4` | — | — | mp4 |
 | pB extended average | `YYYYMMDD_HHMMSS_kcor_l2_pb_extavg.fts.gz` | ext avg pB | pbextavg | FITS, GIF |
