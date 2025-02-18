@@ -12,7 +12,7 @@ A list of the various products produced by the KCor pipeline.
 | Average pB movie |`YYYYMMDD_kcor_l2_pb_avg.mp4` | — | — | mp4 |
 | Cropped pB average | `YYYYMMDD_HHMMSS_kcor_l2_pb_avg_cropped.gif` | — | — | GIF |
 | Cropped average pB movie |`YYYYMMDD_kcor_l2_pb_avg_cropped.mp4` | — | — | mp4 |
-| Enhanced pB average | `YYYYMMDD_HHMMSS_kcor_l2_pb_avg_enhanced.fts.gz` | enh avg pB | pbavgenh | FITS, GIF |
+| Enhanced pB average | `YYYYMMDD_HHMMSS_kcor_l2_pb_avg_enhanced.{fts.gz,gif}` | enh avg pB | pbavgenh | FITS, GIF |
 | Enhanced pB average movie |`YYYYMMDD_kcor_l2_pb_avg_enhanced.mp4` | — | — | mp4 |
 | Cropped enhanced pB average | `YYYYMMDD_HHMMSS_kcor_l2_pb_avg_cropped_enhanced.gif` | — | — | GIF |
 | Cropped enhanced pB average movie |`YYYYMMDD_kcor_l2_pb_avg_cropped_enhanced.mp4` | — | — | mp4 |
