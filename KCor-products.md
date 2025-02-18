@@ -4,7 +4,7 @@ A list of the various products produced by the KCor pipeline.
 
 | Name | Filename | PRODUCT name | Database product name | Formats |
 | --- | --- | -------- | -------- | ---------------- |
-| pB | `YYYYMMDD_HHMMSS_kcor_l2_pb.fts.gz` | pB | pB | FITS, GIF |
+| pB | `YYYYMMDD_HHMMSS_kcor_l2_pb.{fts.gz,gif}` | pB | pB | FITS, GIF |
 | pB cropped | `YYYYMMDD_HHMMSS_kcor_l2_pb_cropped.gif` | — | — | GIF |
 | NRGF | `YYYYMMDD_HHMMSS_kcor_l2_nrgf.fts.gz` | NRGF | nrgf | FITS, GIF |
 | NRGF cropped | `YYYYMMDD_HHMMSS_kcor_l2_nrgf_cropped.gif` | — | — | GIF |
