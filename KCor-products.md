@@ -34,7 +34,7 @@ A list of the various products produced by the KCor pipeline.
 ## Engineering products
 
 | Name | Filename | Formats |
-| --- | --- | --------------— |
+| --- | -------- | ------- |
 | Daily azimuthal profile | `YYYYMMDD.kcor.mean-pb-H.HH.{gif,txt}` | GIF, txt |
 | Daily radial profile | `YYYYMMDD.kcor.radial.intensity.{gif,txt}` | GIF, txt |
 | Radial profiles | `YYYYMMDD_HHMMSS_kcor_profile.gif` | GIF |
