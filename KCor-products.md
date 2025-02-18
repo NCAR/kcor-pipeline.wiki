@@ -41,18 +41,10 @@ A list of the various products produced by the KCor pipeline.
 | Radial NRGF profiles | `YYYYMMDD_HHMMSS_kcor_nrgf_profile.gif` | GIF |
 | Level 0 row/col averages | `YYYYMMDD.kcor.l0.{medrows,medcols}.{cam0,cam1}.gif` | GIF |
 | Level 2 row/col averages | `YYYYMMDD.kcor.l2.{meancols,meanrows,medcols,medrows}.gif` | GIF |
-| Image scale | `YYYYMMDD.kcor.daily.image_scale.{csv,gif}` | GIF, CSV |
-| O1 focus plot | `YYYYMMDD.kcor.{daily,28day}.o1focus.gif` | GIF |
+| Image scale plots | `YYYYMMDD.kcor.{daily,rolling.90day,mission}.image_scale.{csv,gif}` | GIF, CSV |
+| O1 focus plots | `YYYYMMDD.kcor.{daily,28day}.o1focus.gif` | GIF |
 | Daily gain profile | `YYYYMMDD.kcor.gain-profile.gif` | GIF |
-
-
-
-
-20240409.kcor.mission.image_scale.gif
-20240409.kcor.ocen.gif
-20240409.kcor.rocc.gif
-20240409.kcor.rolling.90day.image_scale.gif
-20240409.kcor.sgs.{dec,ra,signal}.gif
-20240409.kcor.sgs.sky_transmission_and_seeing.gif
-20240409.kcor.skytrans-correct.gif
+| Centering plots | `YYYYMMDD.kcor.{ocen,rocc}.gif` | GIF |
+| Daily SGS plots | `YYYYMMDD.kcor.sgs.{dec,ra,signal,sky_transmission_and_seein}.gif` | GIF |
+| Daily sky transmission correction plot | `YYYYMMDD.kcor.skytrans-correct.gif` | GIF |
 
