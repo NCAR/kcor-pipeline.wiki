@@ -6,7 +6,7 @@ A list of the various products produced by the KCor pipeline.
 | --- | --- | -------- | -------- | ---------------- |
 | pB | `YYYYMMDD_HHMMSS_kcor_l2_pb.{fts.gz,gif}` | pB | pB | FITS, GIF |
 | pB cropped | `YYYYMMDD_HHMMSS_kcor_l2_pb_cropped.gif` | — | — | GIF |
-| NRGF | `YYYYMMDD_HHMMSS_kcor_l2_nrgf.fts.gz` | NRGF | nrgf | FITS, GIF |
+| NRGF | `YYYYMMDD_HHMMSS_kcor_l2_nrgf.{fts.gz,gif}` | NRGF | nrgf | FITS, GIF |
 | NRGF cropped | `YYYYMMDD_HHMMSS_kcor_l2_nrgf_cropped.gif` | — | — | GIF |
 | pB average | `YYYYMMDD_HHMMSS_kcor_l2_pb_avg.fts.gz` | avg pB | pbavg | FITS, GIF |
 | Average pB movie |`YYYYMMDD_kcor_l2_pb_avg.mp4` | — | — | mp4 |
