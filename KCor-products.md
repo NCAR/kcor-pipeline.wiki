@@ -30,7 +30,7 @@ A list of the various products produced by the KCor pipeline.
 | Enhanced cropped NRGF average | `YYYYMMDD_HHMMSS_kcor_l2_nrgf_avg_cropped_enhanced.gif` | — | — | GIF |
 | Enhanced cropped NRGF average movie | `YYYYMMDD_kcor_l2_nrgf_avg_cropped_enhanced.mp4` | — | — | mp4 |
 | Enhanced NRGF extended average | `YYYYMMSS_HHMMSS_kcor_l2_nrgf_extavg_enhanced.{fts.gz,gif}` | enh ext avg NRGF | nrgfextavgenh | FITS, GIF |
-| Subtractions | `YYYYMMDD_HHMMSS_kcor_minus_HHMMSS_{good,pass}.fts.gz` | level 2 pB subtraction | pbdiff | FITS, GIF |
+| Subtractions | `YYYYMMDD_HHMMSS_kcor_minus_HHMMSS_{good,pass}.{fts.gz,gif}` | level 2 pB subtraction | pbdiff | FITS, GIF |
 | Subtraction movie |`YYYYMMDD_kcor_minus.mp4` | — | — | mp4 |
 | NRGF + GIF images | `YYYYMMDD_HHMM_kcor_l2_nrgf_and_diff.gif` | — | nrgf+diff | GIF |
 | NRGF + GIF movie |`YYYYMMDD_kcor_l2_nrgf_and_diff.mp4` | — | — | mp4 |
