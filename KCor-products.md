@@ -34,18 +34,16 @@ A list of the various products produced by the KCor pipeline.
 ## Engineering products
 
 | Name | Filename | Formats |
+| --- | --- | --------------— |
 | Daily azimuthal profile | `YYYYMMDD.kcor.mean-pb-H.HH.{gif,txt}` | GIF, txt |
 | Daily radial profile | `YYYYMMDD.kcor.radial.intensity.{gif,txt}` | GIF, txt |
 | Radial profiles | `YYYYMMDD_HHMMSS_kcor_profile.gif` | GIF |
 | Radial NRGF profiles | `YYYYMMDD_HHMMSS_kcor_nrgf_profile.gif` | GIF |
 | Level 0 row/col averages | `YYYYMMDD.kcor.l0.{medrows,medcols}.{cam0,cam1}.gif` | GIF |
 | Level 2 row/col averages | `YYYYMMDD.kcor.l2.{meancols,meanrows,medcols,medrows}.gif` | GIF |
-
 | Image scale | `YYYYMMDD.kcor.daily.image_scale.{csv,gif}` | GIF, CSV |
-
-20240409.kcor.28day.o1focus.gif
-20240409.kcor.daily.o1focus.gif
-20240409.kcor.gain-profile.gif
+| O1 focus plot | `YYYYMMDD.kcor.{daily,28day}.o1focus.gif` | GIF |
+| Daily gain profile | `YYYYMMDD.kcor.gain-profile.gif` | GIF |
 
 
 
