@@ -39,6 +39,7 @@ A list of the various products produced by the KCor pipeline.
 | NRGF + GIF movie |`YYYYMMDD_kcor_l2_nrgf_and_diff.mp4` | — | — | mp4 |
 | Synoptic maps | `YYYYMMDD.kcor.28day.synoptic.rHHH.{fts,gif}` | — | — | FITS, GIF |
 | Enhanced synoptic maps | `YYYYMMDD.kcor.28day.synoptic.enhanced.rHHH.{fts,gif}` | — | — | FITS, GIF |
+| Daily sky transmission and seeing SGS plot | `YYYYMMDD.kcor.sgs.sky_transmission_and_seeing.gif` | GIF |
 
 ## Engineering products
 
@@ -54,7 +55,7 @@ A list of the various products produced by the KCor pipeline.
 | O1 focus plots | `YYYYMMDD.kcor.{daily,28day}.o1focus.gif` | GIF |
 | Daily gain profile | `YYYYMMDD.kcor.gain-profile.gif` | GIF |
 | Centering plots | `YYYYMMDD.kcor.{ocen,rocc}.gif` | GIF |
-| Daily SGS plots | `YYYYMMDD.kcor.sgs.{dec,ra,signal,sky_transmission_and_seeing}.gif` | GIF |
+| Other daily SGS plots | `YYYYMMDD.kcor.sgs.{dec,ra,signal}.gif` | GIF |
 | Daily sky transmission correction plot | `YYYYMMDD.kcor.skytrans-correct.gif` | GIF |
 | Nomask images | `YYYYMMDD_HHMMSS_kcor_l2_pb_nomask.{fts.gz,gif}` | FITS, GIF |
 | Cropped nomask images | `YYYYMMDD_HHMMSS_kcor_l2_pb_cropped_nomask.gif` | GIF |
