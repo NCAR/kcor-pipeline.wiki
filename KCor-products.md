@@ -54,7 +54,7 @@ A list of the various products produced by the KCor pipeline.
 | O1 focus plots | `YYYYMMDD.kcor.{daily,28day}.o1focus.gif` | GIF |
 | Daily gain profile | `YYYYMMDD.kcor.gain-profile.gif` | GIF |
 | Centering plots | `YYYYMMDD.kcor.{ocen,rocc}.gif` | GIF |
-| Daily SGS plots | `YYYYMMDD.kcor.sgs.{dec,ra,signal,sky_transmission_and_seein}.gif` | GIF |
+| Daily SGS plots | `YYYYMMDD.kcor.sgs.{dec,ra,signal,sky_transmission_and_seeing}.gif` | GIF |
 | Daily sky transmission correction plot | `YYYYMMDD.kcor.skytrans-correct.gif` | GIF |
 | Nomask images | `YYYYMMDD_HHMMSS_kcor_l2_pb_nomask.{fts.gz,gif}` | FITS, GIF |
 | Cropped nomask images | `YYYYMMDD_HHMMSS_kcor_l2_pb_cropped_nomask.gif` | GIF |
